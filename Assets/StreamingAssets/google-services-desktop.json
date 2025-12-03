@@ -1,0 +1,31 @@
+{
+  "project_info": {
+    "project_number": "229346812873",
+    "project_id": "colyseus-7c6a5",
+    "storage_bucket": "colyseus-7c6a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:229346812873:ios:953b98f9d4ff0aa95ebe18",
+        "android_client_info": {
+          "package_name": "com.arge.findimposter"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyClCV6OnDy-x5wi6dxPkT5iisiU2_5NUaQ"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 0
+        },
+        "appinvite_service": {
+          "status": 1
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
